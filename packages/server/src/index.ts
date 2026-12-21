@@ -3,7 +3,7 @@ import * as dotenv from "dotenv";
 
 require("express-async-errors");
 
-// DB Connections,Middleware,Routes,Swagegr
+// DB Connections, Middleware, Routes, Swagegr
 import notFoundMiddleware from "./middleware/notFound";
 import errorHandlerMiddleware from "./middleware/errorHandler";
 
@@ -40,11 +40,8 @@ app.use(
       process.env.CORS_PRODUCTION_CLIENT_ORIGIN as string,
     ],
     credentials: true,
-  })
+  }),
 );
-
-console.log(process.env.CORS_TESTING_CLIENT_ORIGIN as string);
-console.log(process.env.CORS_PRODUCTION_CLIENT_ORIGIN as string);
 
 app.use(helmet());
 
@@ -61,7 +58,7 @@ app.use(
   rateLimiter({
     windowMs: 15 * 60 * 1000,
     max: isNaN(maxRateLimit) ? 5000 : maxRateLimit,
-  })
+  }),
 );
 
 const PORT = process.env.PORT || 4000;

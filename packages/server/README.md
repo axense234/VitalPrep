@@ -52,7 +52,7 @@ https://vitalprep-meal.com
 ### DB URLS
 
 - **DATABASE_URL** = the url of your postgresql db instance, can be left on the default value since it is composed of other respective env variables or can be changed for a quick setup
-- **REDIS_INSTANCE_URL** = the same as **DATABASE_URl** but for redis
+- **REDIS_URI** = the same as **DATABASE_URl** but for redis
 
 ### Installation and Execution
 
