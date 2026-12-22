@@ -22,7 +22,7 @@
 - **Multilingual capabilities**: Choose between **English** / **Romanian** / **French** / **German**
 - **Navigate the app**: Use the **Sidebar** and the **Footer** to find every resource you need
 - **Learn using the app**: Read the app **Guide** to gain insight about the process 
-- **Get the answears you seek**: A **FAQ** page for your questions is available
+- **Get the answers you seek**: A **FAQ** page for your questions is available
 - **Create Entities**: Use the **Create Tool** to create **Ingredients** / **Utensils** / **Recipes** / **Day Plans** / **Session Templates** / **Meal Prep Plans**
 - **Observe Entities**: Use the **Multi-View Tool** to view your created entities
 - **Add and View your Session Logs**: Add a **Session Log** and view a **Session Log** through the offered pages
